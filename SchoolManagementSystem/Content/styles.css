@@ -1,0 +1,72 @@
+﻿/* Sidebar styles */
+.wrapper {
+    display: flex;
+}
+
+.sidebar {
+    width: 250px;
+    background: #2c3e50;
+    height: 100vh;
+    position: fixed;
+    top: 0;
+    left: 0;
+    overflow-y: auto;
+    padding-top: 20px;
+}
+
+.main_content {
+    margin-left: 250px; /* Leaves space for the sidebar */
+    width: calc(100% - 250px);
+    padding: 20px;
+}
+
+/* Sidebar menu items */
+.sidebar_menu {
+    list-style: none;
+    padding: 0;
+}
+
+    .sidebar_menu li {
+        padding: 10px;
+        cursor: pointer;
+        color: #fff;
+    }
+
+        .sidebar_menu li a {
+            display: flex;
+            align-items: center;
+            text-decoration: none;
+            color: #fff;
+        }
+
+            .sidebar_menu li a:hover {
+                background: #34495e;
+            }
+
+.icon {
+    width: 30px;
+    text-align: center;
+    margin-right: 10px;
+}
+/* Dropdown menu */
+.dropdown-menu {
+    display: none;
+    background: #34495e;
+    padding-left: 20px;
+}
+
+    .dropdown-menu li {
+        padding: 8px;
+    }
+
+        .dropdown-menu li a {
+            color: #fff;
+        }
+
+            .dropdown-menu li a:hover {
+                color: #f1c40f;
+            }
+
+.dropdown.open .dropdown-menu {
+    display: block;
+}
